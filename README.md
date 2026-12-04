@@ -1,7 +1,5 @@
 <h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you.</h1>
 
-![](https://visitor-badge.glitch.me/badge?page_id=Promacanthus.Promacanthus)
-
 <p>Welcome to my page! </br> 
 
 I'm [bowen zhu](https://github.com/Promacanthus)!
@@ -20,12 +18,6 @@ I'm [bowen zhu](https://github.com/Promacanthus)!
 -->
 
 [![My Skills](https://skillicons.dev/icons?i=bash,docker,git,github,gitlab,go,grafana,kubernetes,linux,md,ubuntu,vscode)](https://skillicons.dev)
-
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=promacanthus&repo=awesome-golang-ai" />
-</a>
-
-<p>Visitor count<br><img src="https://profile-counter.glitch.me/promacanthus/count.svg" /></p>
 
 ![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
 ![Dependabot](https://img.shields.io/badge/dependabot-025E8C?style=for-the-badge&logo=dependabot&logoColor=white)

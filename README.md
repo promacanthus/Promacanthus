@@ -1,36 +1,11 @@
-<h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you.</h1>
+![Finn Zhu](./profile-banner.svg)
 
-<p>Welcome to my page! </br> 
+## Selected work
 
-I'm [bowen zhu](https://github.com/Promacanthus)!
+### [Zivvi](https://github.com/yuzio-ai/zivvi) · YUZIO
 
-#### About me
+A native macOS workbench for coding agents and their sessions.
 
-- 🔭 I’m currently working on AI agent.
-- 🌱 I’m currently learning rust.
-- 📫 How to reach me: promacanthus@gmail.com
-<!--
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [awesome-golang-ai](https://github.com/promacanthus/awesome-golang-ai)
 
-[![My Skills](https://skillicons.dev/icons?i=bash,docker,git,github,gitlab,go,grafana,kubernetes,linux,md,ubuntu,vscode)](https://skillicons.dev)
-
-![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
-![Dependabot](https://img.shields.io/badge/dependabot-025E8C?style=for-the-badge&logo=dependabot&logoColor=white)
-![Google Chrome](https://img.shields.io/badge/Google%20Chrome-4285F4?style=for-the-badge&logo=GoogleChrome&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/gitlab%20ci-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06)
-![Wikipedia](https://img.shields.io/badge/Wikipedia-%23000000.svg?style=for-the-badge&logo=wikipedia&logoColor=white)
-![macOS](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=macos&logoColor=F0F0F0)
-
-<h3>Where to find me</h3>
-<p><a href="https://github.com/promacanthus" target="_blank"><img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer"/>
-</p>
+A curated guide to building AI applications in Go.

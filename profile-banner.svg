@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="58 110 884 542" width="884" height="542" role="img" aria-labelledby="title desc">
+  <title id="title">Finn Zhu</title>
+  <desc id="desc">Developer tools for working with AI agents. A layered print inspired by code diffs.</desc>
+  <defs>
+    <path id="sheet" d="M0 0h492v290H0z"/>
+    <pattern id="paper" width="31" height="29" patternUnits="userSpaceOnUse">
+      <path fill="#b9b3a4" opacity=".2" d="M1 2h1v1H1z M14 5h.8v.8H14z M27 10h1v1h-1z M10 19h.7v.7H10z M21 25h.8v.8H21z"/>
+    </pattern>
+  </defs>
+  <path fill="#eeeae0" d="M58 110h884v542H58z"/>
+  <path fill="url(#paper)" d="M58 110h884v542H58z"/>
+  <g fill="none" stroke="#8c8a7f" stroke-width=".8">
+    <path d="M90 166h820M90 600h820M691 186v76"/>
+    <path opacity=".7" d="M87 307h10m-5-5v10M903 307h10m-5-5v10M87 590h10m-5-5v10M903 590h10m-5-5v10"/>
+  </g>
+  <g fill="#1b1c17" font-family="ui-monospace, Menlo, Consolas, monospace" letter-spacing="1.2">
+    <text x="90" y="147" font-size="12">PROMACANTHUS / GITHUB</text>
+    <text x="909" y="147" font-size="12" text-anchor="end">01 / PROFILE</text>
+    <text x="90" y="624" font-size="11">AGENT WORKFLOWS / DEVELOPER TOOLS / OPEN SOURCE</text>
+  </g>
+  <!-- Outlined name keeps its typography the same on every platform. -->
+  <g fill="#1b1c17">
+    <path transform="translate(84.00 256.50) scale(0.055175781 -0.055175781)" d="M188 1493H1227V1202H573V924H1188V633H573V0H188Z"/>
+    <path transform="translate(154.79 256.50) scale(0.055175781 -0.055175781)" d="M188 1493H573V0H188Z"/>
+    <path transform="translate(190.43 256.50) scale(0.055175781 -0.055175781)" d="M188 1493H618L1161 469V1493H1526V0H1096L553 1024V0H188Z"/>
+    <path transform="translate(278.60 256.50) scale(0.055175781 -0.055175781)" d="M188 1493H618L1161 469V1493H1526V0H1096L553 1024V0H188Z"/>
+    <path transform="translate(399.72 256.50) scale(0.055175781 -0.055175781)" d="M115 1493H1370V1260L569 291H1393V0H92V233L893 1202H115Z"/>
+    <path transform="translate(475.26 256.50) scale(0.055175781 -0.055175781)" d="M188 1493H573V924H1141V1493H1526V0H1141V633H573V0H188Z"/>
+    <path transform="translate(563.43 256.50) scale(0.055175781 -0.055175781)" d="M188 1493H573V598Q573 413 633.5 333.5Q694 254 831 254Q969 254 1029.5 333.5Q1090 413 1090 598V1493H1475V598Q1475 281 1316.0 126.0Q1157 -29 831 -29Q506 -29 347.0 126.0Q188 281 188 598Z"/>
+  </g>
+  <g fill="#1b1c17" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700">
+    <text x="709" y="202">Developer tools</text>
+    <text x="709" y="228">for working with</text>
+    <text x="709" y="254">AI agents.</text>
+  </g>
+  <g stroke="#1b1c17" stroke-width="1.1" vector-effect="non-scaling-stroke">
+    <use href="#sheet" transform="matrix(1 -.118 .49 .55 195 411)" fill="#c1bdaf"/>
+    <use href="#sheet" transform="matrix(1 -.118 .49 .55 190 402)" fill="#d9d5c7"/>
+    <use href="#sheet" transform="matrix(1 -.118 .49 .55 219 386)" fill="#e4e0d4"/>
+    <use href="#sheet" transform="matrix(1 -.118 .49 .55 254 377)" fill="#b0ad9f"/>
+    <use href="#sheet" transform="matrix(1 -.118 .49 .55 251 370)" fill="#23241e"/>
+  </g>
+  <g transform="matrix(1 -.118 .49 .55 251 370)">
+    <path fill="none" stroke="#777868" stroke-width="1.1" d="M23 25h446M23 265h446M23 21v9m40-9v9m40-9v9m40-9v9m40-9v9m40-9v9m40-9v9m40-9v9m40-9v9m40-9v9m40-9v9m46-9v9M23 260v9m40-9v9m40-9v9m40-9v9m40-9v9m40-9v9m40-9v9m40-9v9m40-9v9m40-9v9m40-9v9m46-9v9"/>
+    <path fill="#e9e7d5" d="M38 71h141l-19 18H94v17h50l-33 29H38z M371 82h83v24h-83z M371 188h83v25h-83z"/>
+    <path fill="#a4a58e" d="M38 152h53l-34 30H38z M128 166l62-60h51l-66 60z"/>
+    <path fill="#f2fa38" d="M221 123h41V80h44v43h44v42h-44v46h-44v-46h-41z"/>
+    <path fill="none" stroke="#96977e" d="M38 242h413"/>
+  </g>
+  <path fill="none" stroke="#8c8a7f" stroke-width=".8" d="M153 548h29l25-16M780 555h-23l-29-17"/>
+  <g fill="#53544d" font-family="ui-monospace, Menlo, Consolas, monospace" letter-spacing=".85">
+    <text x="113" y="322" font-size="11">REVISION STUDY</text>
+    <text x="114" y="550" font-size="10">SOURCE</text>
+    <text x="795" y="557" font-size="10">PATCH / 01</text>
+  </g>
+</svg>
